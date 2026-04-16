@@ -57,3 +57,7 @@ npm test
 
 ## 📦 Collection Postman
 Importe o arquivo `api-filmes.postman_collection.json` no Postman.
+
+## 🌐 Deploy
+
+API disponível em: https://projeto-apis.onrender.com
